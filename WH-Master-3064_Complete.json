@@ -1,0 +1,1755 @@
+{
+  "metadata": {
+    "as_of": "3064-05-01",
+    "universe": "BTA 3062",
+    "file": "WH-Master.json",
+    "prepared_at_utc": "2025-09-01T00:14:12.006133Z",
+	"last_updated_iso": "3064-08-30"
+  },
+  {
+	"timestamp_iso": "3064-08-30T00:00:00",
+	"summary": "Added 3064-06→3064-08 dossier: Tenebris/Gwyn ops, Sian decap & stabilization, tech (HEWAR, Wraith, Omega Black, DAYSTROM), and Project LONG CLAW (118.4 LY)."
+  },
+  {
+	  "3064-06_to_3064-08_WildHunt_Dossier_Update": {
+		"last_updated_iso": "3064-08-30",
+		"summary": "Tenebris/Theta-9 recovery (Gwyn + Hounds + Omega-Black + Wraith), WoB interception and destruction, Herotitus reveal & crew-up, Sian decapitation and Candace’s stewardship, and Project LONG CLAW K-F extension test (Coffee→Blackglass 118.4 LY).",
+		"timeline": [
+		  {
+			"date_range": "3064-06 (Vey → Theta-9/Tenebris)",
+			"events": [
+			  "IE decrypts Black Watch Capt. Joshua Watts’ journal; hidden system located (Theta-9 / ‘Tenebris’).",
+			  "WoB interest confirmed; Hunt accepts IE contract (10M C-bills; full salvage on non-academic).",
+			  "Rei seeds HEWAR ‘Sirens’ along route (ghost fleets + seismic terminal mines)."
+			]
+		  },
+		  {
+			"date_range": "3064-06 (Transit/Contact)",
+			"events": [
+			  "WoB group: Black Lion II cruiser + 2× Zechetinu + 4× Overlords. Two corvettes destroyed in <10s by Siren killbox; cruiser avoids further lures."
+			]
+		  },
+		  {
+			"date_range": "3064-06 (System Entry)",
+			"events": [
+			  "DAYSTROM finds: derelict mountain base w/ blast door; lunar shipyard; offline unknown cruiser masked near inner dead world.",
+			  "Teams split: Sable→shipyard; Banshee→mountain base; Skid holds orbital hammer with Revenant."
+			]
+		  },
+		  {
+			"date_range": "3064-06 (Findings & Unlocks)",
+			"events": [
+			  "Shipyard under OMEGA BLACK (Huggins-Alpha AI). Paper caches reveal Arawn cruiser & Cŵn Annwn dropships specs (bay-framed ‘claws’).",
+			  "Mountain base opens on Hanni Schmitt motto + gene descendent policy; CO office recovered (Wraith armor proto, Vigilant sidearm, memos).",
+			  "Omega Black reactivated under descendent override; fab lines & automation spun up; cruiser and yard awakened."
+			]
+		  },
+		  {
+			"date_range": "3064-06 (Commissioning)",
+			"events": [
+			  "Arawn-class commissioned as **Gwyn**; three dropships = **Hounds** (α/β/γ).",
+			  "Automation supports ~100 skeleton crew; internal drones and AI DC operational."
+			]
+		  },
+		  {
+			"date_range": "3064-06 (Tenebris Defense & Exfil)",
+			"events": [
+			  "WoB kills IE JumpShip; Hunt response: Sirens force Overlords to ground; Gwyn/Hounds ambush and kill cruiser; Sirens drop as kinetic pylons to erase landing site; ground lances mop up.",
+			  "Site sanitized: salvage extracted; Omega Black secured; base & yard destroyed; location compartmentalized."
+			]
+		  },
+		  {
+			"date_range": "3064-07 (Return & Reveal)",
+			"events": [
+			  "Echo reappears at Coromodir after 11 weeks dark; private reveal of Gwyn to Alliance leaders at Herotitus; asset pledged as hidden Alliance deterrent.",
+			  "Capt. **Kira Halverson** takes Gwyn; mixed crew (FedSuns veterans + Periphery talent). Echo designated fab/R&D/DAYSTROM hub."
+			]
+		  },
+		  {
+			"date_range": "3064-07→08 (Quiet sorties)",
+			"events": [
+			  "Pirates/privateers vanish along Three Claws corridor; no confirmed hull IDs; rumor: ‘shadows are hunting’."
+			]
+		  },
+		  {
+			"date_range": "3064-08 (Sian Operation: ‘Night of the Claws’)",
+			"events": [
+			  "Gwyn micro-warps under HEWAR onto cruiser screen; first cruiser + corvettes erased; orbital platforms blinded and slapped.",
+			  "Hound-Alpha hot-drops Reaver/Revenant/Raptor on Palace; exits blocked; Hound-Beta inserts 25 Wraiths.",
+			  "Reika ‘Rei’ Schmitt executes Sun-Tzu, Kali, Priest, Marishkova director, two CCAF generals; grenade finishes room. Full record captured; exfil clean."
+			]
+		  },
+		  {
+			"date_range": "D+0→D+30 (Stabilization)",
+			"events": [
+			  "Alliance humanitarian corridors flow; Sian Council invites **Candace Liao** as **Steward**; first decrees: water, bread, wages, extraterritorial relief lanes, Houses restricted to escort/repair, amnesty for nonviolent curfew violations.",
+			  "Public narrative: ‘Death does not fear Death’ → ‘Hands for the hungry’. Metrics: convoy completion >97%; water uptime core 22h/day; staple index −24% from D+3 peak; violent incidents/week −40%."
+			]
+		  },
+		  {
+			"date_range": "3064-08 (R&D: Project LONG CLAW)",
+			"events": [
+			  "Sumire + Yang theory: lock clean harmonic at **70%** main charge; inject **lithium** in parallel to maintain coherence and expand envelope beyond 30 LY.",
+			  "Remote JumpShip **Write-Off** (refit civilian sloop) executes Coffee→Blackglass single translation **118.4 LY** with DAYSTROM & ‘starchime’ buoys; parked at terminus; program compartmentalized."
+			]
+		  }
+		],
+		"operations": {
+		  "codename_Tenebris": {
+			"objectives": ["Secure Black Watch archive; recover assets; deny WoB; compartmentalize location"],
+			"assets": ["Gwyn (Arawn)", "Hounds (Cŵn Annwn)", "Omega Black AI", "Wraith Armor", "Fab/automation"],
+			"tactics": ["HEWAR Sirens", "Kinetic pylon terminal strike", "ECM masking", "Timed ambush"],
+			"status": "Complete; site destroyed"
+		  },
+		  "op_Sian_Night_of_Claws": {
+			"objectives": ["Decapitate CC leadership; record for deterrence; enable Candace stewardship"],
+			"sequence": ["Orbit kill", "Palace kill", "Exit denial", "Wraith clearance", "Exfil"],
+			"ground_forces": ["Reaver (Oblige/Angau/Helmaw/Flatline)", "Revenant (Hexline/Breaker/Castor/Pollux)", "Raptor (Kurohane/Clawrider/Monarch/Ironclad)", "25 Wraiths"],
+			"outcome": "Targets neutralized; orbit suppressed; zero friendly KIA; extraction clean"
+		  }
+		},
+		"technology": {
+		  "HEWAR": {
+			"description": "High-Energy Waveform Absorption/Refraction; ghosting & lock denial; the ‘black claws’.",
+			"notes": ["Field grows ~50% under micro-warp and KF translation (empirical)"],
+			"doctrine": ["Mask strike packages; blind locks; avoid friendly-fire cones; keep rare in routine ops"]
+		  },
+		  "Sirens": {
+			"description": "Autonomous decoy pylons w/ HEWAR modulation + terminal seismic-mine kinetic drop.",
+			"use_cases": ["Route denial", "Lure/ambush", "Orbital DFA on massed landers"]
+		  },
+		  "Arawn_Class_Cruiser_Gwyn": {
+			"role": "Hunter-cruiser (destroyer agility, dreadnought punch)",
+			"integration": ["Three bay-framed dropships ‘Hounds’ (claws); combined salvo cores capitals"],
+			"crew": "Automation supports ~100 skeleton; AI DC; drones",
+			"status": "Operational (hidden asset)"
+		  },
+		  "Cwn_Annwn_Hounds": {
+			"role": "Skin-tight docked claws; rapid detach/attach; overwatch & insertion; HEWAR-capable",
+			"pilots": ["Skid", "Sable", "Banshee"]
+		  },
+		  "Wraith_Armor": {
+			"description": "CSCbt prototype battle dress: chameleon lattice + mech-grade cooling veins (red pulsing) + HEWAR module",
+			"effects": ["Infantry survivability in high-heat ops; psychological shock; enables egress combat"],
+			"status": "Deployed (25); fab ramping"
+		  },
+		  "Omega_Black_AI": {
+			"core": "Huggins-Alpha SDS security layer (site authority/unlock chain)",
+			"policies": "Descendent override (Hanni Schmitt) active",
+			"status": "Secured in vault; Hellion custodian"
+		  },
+		  "DAYSTROM": {
+			"description": "System-wide sensor lattice (drones + analytics); paints civ/mil picture; cues ECM/interdiction",
+			"status": "Operational on Echo; corridor backbone"
+		  },
+		  "Whistler_Thumper": {
+			"description": "Hellion’s triple-stage HE round (whistle → sticky det-packs → autoseeded mines)",
+			"legal": "Command authorization only; ROE tightly constrained"
+		  },
+		  "Long_Claw_KF_Extension": {
+			"theory": "Lock clean harmonic at 70% main charge; inject lithium in parallel to keep coherence and expand envelope >30 LY",
+			"test": "Remote sloop ‘Write-Off’ Coffee→Blackglass 118.4 LY (success)",
+			"controls": ["Remote only", "DAYSTROM supervision", "Starchime buoys", "Abort on Hel-like behavior"],
+			"status": "BLACK—CO authorization only"
+		  }
+		},
+		"people_updates": {
+		  "command": ["Reika ‘Rei’ Schmitt (CO)", "Tex (XO/Anchor)", "Hellion (R&D fires/ECM)", "Scrub (Medical/Heavy)"],
+		  "naval": ["Kira Halverson (Captain, Gwyn)", "Sumire (Flight/NAV, Echo)", "Farah (DAYSTROM)", "Yang (Engineering)"],
+		  "alliances": ["Kamea Arano", "Naomi Centrella", "Candace Liao (Steward)"],
+		  "security": ["Hugo (Chief, Wraiths)"]
+		},
+		"doctrine_notes": [
+		  "Deterrence by inevitability: predators must believe the kill arrives before the thought.",
+		  "Bread before banners: stabilization starts with logistics, not symbols.",
+		  "Keep the King weird: never normalize Gwyn; use Echo/Hounds for 90% of problems."
+		],
+		"security_classification": "HUNT/BLACK — compartmentalize; Tenebris and Blackglass coordinates redacted."
+	  }
+	},
+  "unit": {
+    "name": "Wild Hunt",
+    "callsign": "The Hunt",
+    "founded": "3059-01 (Periphery, rimward of Aurigan Reach)",
+    "founders": [
+      "Reika 'Rei' Schmitt",
+      "Randolph 'Tex' Checkers"
+    ],
+    "ethos": [
+      "Protect civilians first",
+      "Scalpel over sledgehammer",
+      "No corporate slavers; no war crimes",
+      "Walk away if a client breaks the code",
+	  "No matter the cost, no matter the foe"
+    ],
+    "reputation_tags": [
+      "Reliable",
+      "Surgical",
+      "Discreet",
+      "Civilians-first"
+    ],
+    "crest": {
+      "shield": "Matte black field",
+      "mark": "Three red claws; negative space forms a primeval hunter’s mask",
+      "designed_by": [
+        "Alicia 'Hellion' McEvedy",
+        "Giselle 'Crash' Armand",
+        "Sumire Meyer"
+      ],
+      "born_of": "One all-nighter of coffee and laughter on Coromodir, 3062-12"
+    }
+  },
+  "ships": {
+    "Echo": {
+      "class": "Argo-class Jumpship/Liveship",
+      "role": "Mobile HQ / carrier / habitat",
+      "command": {
+        "shipmaster": "Sumire Meyer",
+        "xo_ops": "Darius Oliveira",
+        "science_signals": "Farah Murad"
+      },
+      "systems": {
+        "DAYSTROM": "Advanced EWAR/sensor fusion (non-AI); buoy-net, micro-lidar, KF-ripple heuristics; passive-first doctrine",
+        "Hydroponics": "Fresh greens; water recycling upgrade (3062-12)",
+        "Collars": "Triple Leopard collars"
+      }
+    },
+    "Leopards": [
+      {
+        "name": "Leopard-Alpha",
+        "pilot": "Juno 'Skid' Reza",
+        "status": "Operational"
+      },
+      {
+        "name": "Leopard-Bravo",
+        "pilot": "Jack 'Sable' Williams",
+        "status": "Operational (purchased 3062-12 for 6,000,000 C-bills)"
+      },
+      {
+        "name": "Leopard-Gamma",
+        "pilot": "Jin 'Banshee' Worth",
+        "status": "Operational (acquired via taking over Max's Minutes"
+      }
+    ],
+    "support": {
+      "APC": {
+        "type": "Armored APC",
+        "role": "Security insertions",
+        "team": 25,
+        "source": "Coalition veterans"
+      }
+    }
+  },
+  "personnel": {
+    "command": [
+      {
+        "name": "Reika 'Rei' Schmitt",
+        "role": "Company Commander, Reaver Lead",
+        "origin": "Terran Hegemony line (Black Watch legacy, secret)",
+        "born": "3029 (est.)",
+        "bio": [
+          "Tukayyid veteran (kept secret)",
+          "Protégé of Raiju",
+          "Founded Wild Hunt with Tex in 3059"
+        ],
+        "psych": {
+          "summary": "Cold precision, duty absolutist; trains to exhaustion ('suicide sets'); trauma well-compartmentalized.",
+          "strengths": [
+            "Uncanny mech control",
+            "Battlefield composure",
+            "Loyalty to civilians"
+          ],
+          "risks": [
+            "Self-harm via overtraining",
+            "Isolationist tendencies"
+          ],
+          "bonds": [
+            "Raiju (mentor, deceased)",
+            "Tex (co-founder)",
+            "Hunt as surrogate family",
+			"Hellion (sister-in-arms)",
+			"Scrub (brother-in-arms)"
+          ]
+        }
+      },
+      {
+        "name": "Randolph 'Tex' Checkers",
+        "role": "XO (Field), Reaver Anchor",
+        "origin": "Lyran Commonwealth (Skye)",
+        "born": "3026 (est.)",
+        "bio": [
+          "Clan Invasion survivor",
+          "Co-founded the Hunt 3059",
+          "Coffee rituals; quiet strength"
+        ],
+        "psych": {
+          "summary": "Stoic 'mountain'; humor as stress relief; hyper-reliable under fire.",
+          "strengths": [
+            "Immense physical strength",
+            "Unflappable in chaos",
+            "Mentor presence for crews"
+          ],
+          "risks": [
+            "Attachment to high-risk gambits (DFAs)",
+            "Underplays injuries"
+          ],
+          "bonds": [
+            "Rei (mutual trust)",
+            "Yang (maintenance partner)",
+            "Crew (protective)",
+			"Hellion (sister-in-arms)",
+			"Scrub (brother-in-arms)"
+          ]
+        }
+      }
+    ],
+    "mechwarriors_core": [
+      {
+        "name": "Alicia 'Hellion' McEvedy",
+        "role": "Weapons/Engineering; Reaver Artillery",
+        "origin": "Periphery (rumored Sanctuary ties)",
+        "born": "3034 (est.)",
+        "bio": [
+          "Joined 3059-10",
+          "Designed Helmaw’s revolver Thumper",
+          "Laughs in fire"
+        ],
+        "psych": {
+          "summary": "Brilliant and volatile; combat euphoria; creative problem solver.",
+          "strengths": [
+            "Innovative weapons integration",
+            "Shock tactics",
+            "Morale catalyst"
+          ],
+          "risks": [
+            "Overpressure on experimental kit",
+            "Pyro-leaning thrill seeking"
+          ],
+          "bonds": [
+			"Rei (mutual trust)",
+			"Scrub (water to her fire)",
+			"Tex (big brother)",
+            "Yang (engineering foil)",
+            "Sumire (night-shift partner in crime)"
+          ]
+        }
+      },
+      {
+        "name": "Abe 'Scrub' Chung",
+        "role": "Company Surgeon; Heavy Assault",
+        "origin": "Capellan Confederation (exiled minor noble)",
+        "born": "3031 (est.)",
+        "bio": [
+          "Joined 3060-03",
+          "Field surgeon turned mech killer",
+          "Captured Victoria’s King Crab"
+        ],
+        "psych": {
+          "summary": "Clinical, empathetic off-field; terrifyingly detached in combat.",
+          "strengths": [
+            "Target dismemberment",
+            "Triage under fire",
+            "Calm morale anchor"
+          ],
+          "risks": [
+            "Compartmentalization bleed-over",
+            "Gallows humor unnerves recruits"
+          ],
+          "bonds": [
+            "Rei (mutual trust)",
+			"Hellion (he secretly enjoys her chaos)",
+			"Tex (the mountain that always helps)",
+            "Med teams (teacher)"
+          ]
+        }
+      }
+    ],
+    "flight_ops": [
+      {
+        "name": "Sumire Meyer",
+        "role": "Shipmaster/Navigator – Echo",
+        "origin": "Magistracy of Canopus",
+        "born": "3033 (est.)",
+        "bio": [
+          "Black-market whisperer",
+          "Brought in superchargers & rare parts",
+          "Leads Echo helm"
+        ],
+        "psych": {
+          "summary": "Hard-nosed pragmatist; loyal fixer; adrenaline comfort with 'legal grey'.",
+          "strengths": [
+            "Navigation under fire",
+            "Smuggler networks",
+            "Crisis piloting"
+          ],
+          "risks": [
+            "Risk normalization",
+            "Over-trust in old contacts"
+          ],
+          "bonds": [
+            "Hellion & Crash (crest all-nighter)",
+            "Rei (mission confidante)"
+          ]
+        }
+      },
+      {
+        "name": "Juno 'Skid' Reza",
+        "role": "Leopard-Alpha Drop Pilot",
+        "origin": "Hanseatic League (defector)",
+        "born": "3032 (est.)",
+        "bio": [
+          "Refused to vent civilians; fled League",
+          "Panzyr debris-thread landing legend"
+        ],
+        "psych": {
+          "summary": "Daredevil precision pilot; hedonist off-duty; work-first when it counts.",
+          "strengths": [
+            "Impossible insertions",
+            "G-tolerance",
+            "Fast decision loops"
+          ],
+          "risks": [
+            "Adrenaline chasing",
+            "Gambling urges"
+          ],
+          "bonds": [
+            "Sumire (pilot rivalry/friendship)",
+            "Tex (coffee supplier)"
+          ]
+        }
+      },
+      {
+        "name": "Jack 'Sable' Williams",
+        "role": "Leopard-Bravo Drop Pilot",
+        "origin": "Free Worlds League (ex-smuggler)",
+        "born": "3030 (est.)",
+        "bio": [
+          "Hired 3062-12 with Leopard purchase",
+          "Smooth operator, cool under fire"
+        ],
+        "psych": {
+          "summary": "Professional courier mindset; plan B/C/D always in pocket.",
+          "strengths": [
+            "Route crafting",
+            "Hot LZ discipline",
+            "Quiet leadership"
+          ],
+          "risks": [
+            "Overconfidence in evasion",
+            "Solitary tendencies"
+          ],
+          "bonds": [
+            "Sumire (helm coordination)",
+            "Security team (insert drills)"
+          ]
+        }
+      },
+	  {
+		  "name": "Jin 'Banshee' Worth",
+		  "role": "Leopard-Alpha Drop Pilot",
+		  "origin": "Federated Suns (discharged aerospace corps)",
+		  "born": "3028 (est.)",
+		  "bio": [
+			"Recruited 3063-05 during Vey Expedition",
+			"Earned callsign after screaming dive-run at a Clan dropship",
+			"Brought a battered Leopard into Hunt service"
+		  ],
+		  "psych": {
+			"summary": "Adrenaline addict with combat aviator instincts; thrives in chaos.",
+			"strengths": [
+			  "Fearless atmosphere insertions",
+			  "Aggressive maneuvering under fire",
+			  "Unshakable nerve in re-entry profiles"
+			],
+			"risks": [
+			  "Reckless attack dives",
+			  "Tendency to taunt enemies over comms"
+			],
+			"bonds": [
+			  "Skid (rivalry/banter over precision vs. style)",
+			  "Hellion (shared appreciation for 'loud entrances')"
+			]
+		  }
+	   }
+    ],
+    "ops_science": [
+      {
+        "name": "Darius Oliveira",
+        "role": "Operations/Finance",
+        "origin": "Aurigan Reach",
+        "born": "3025 (est.)",
+        "bio": [
+          "Keeps the books and the heartbeat",
+          "Negotiated half-salvage miracles"
+        ],
+        "psych": {
+          "summary": "Realist; keeps risks measured; paternal with crews.",
+          "strengths": [
+            "Negotiation",
+            "Risk gating",
+            "Operational clarity"
+          ],
+          "risks": [
+            "Cynicism drift",
+            "Sleeplessness"
+          ],
+          "bonds": [
+            "Rei (truth teller)",
+            "Kamea (professional respect)"
+          ]
+        }
+      },
+      {
+        "name": "Farah Murad",
+        "role": "Science/Signals",
+        "origin": "Lyran-educated",
+        "born": "3033 (est.)",
+        "bio": [
+          "Rebuilt DAYSTROM",
+          "Hydroponics lead",
+          "SLDF archive diver"
+        ],
+        "psych": {
+          "summary": "Warm, meticulous; the ship’s conscience.",
+          "strengths": [
+            "Systems integration",
+            "Intel fusion",
+            "Crew cohesion"
+          ],
+          "risks": [
+            "Empathy overload",
+            "Analysis paralysis (rare)"
+          ],
+          "bonds": [
+            "Sumire (bridge team)",
+            "Hellion (lab partner)"
+          ]
+        }
+      },
+      {
+        "name": "Yang Virtanen",
+        "role": "Chief Tech",
+        "origin": "Periphery scrapyards",
+        "born": "3024 (est.)",
+        "bio": [
+          "Miracle worker; curses like artillery; built supercharger fits"
+        ],
+        "psych": {
+          "summary": "Gruff guardian; perfectionist under impossible timelines.",
+          "strengths": [
+            "Field fabrication",
+            "Battle damage triage",
+            "Mentoring techs"
+          ],
+          "risks": [
+            "Overwork burnout",
+            "Blunt to a fault"
+          ],
+          "bonds": [
+            "Tex (shop mule)",
+            "Hellion (mad science co-pilot)"
+          ]
+        }
+      }
+    ],
+	"raptor": [
+		  {
+			"name": "Lt. Rhea 'Virago' Takemura",
+			"role": "Raptor CO",
+			"origin": "Draconis Combine (Kuritan, Yakuza ties)",
+			"born": "3033 (est.)",
+			"bio": [
+			  "Born into a Kuritan Yakuza family in Pesht District",
+			  "Cut ties after syndicate used civilians as pawns in turf war",
+			  "Exiled; drifted into Periphery as muscle-for-hire",
+			  "Survivor of pirate massacres on the Combine frontier",
+			  "Joined Hunt 3063-05 during Vey Expedition"
+			],
+			"psych": {
+			  "summary": "Yakuza past left her scarred but sharpened; ruthlessly protective of those she claims as 'family'.",
+			  "strengths": [
+				"Heavy recon tactics",
+				"Shadow Hawk mastery",
+				"Psychological warfare",
+				"Criminal underworld contacts"
+			  ],
+			  "risks": [
+				"Instinct to solve dishonor with blood",
+				"Buried shame over syndicate years",
+				"Relentless pursuit once target is marked"
+			  ],
+			  "bonds": [
+				"Kraken (mutual survivor bond)",
+				"Rei (respect, emulation)",
+				"Hunt (new 'family' replacing her past)"
+			  ]
+			}
+		  },
+		  {
+			"name": "Sgt. Thane 'Kraken' Bennett",
+			"role": "Raptor XO",
+			"origin": "Taurian Concordat (former special operations)",
+			"born": "3032 (est.)",
+			"bio": [
+			  "Born on Pinard; drafted into Taurian Defense Force special operations",
+			  "Excelled at ambush and infiltration tactics",
+			  "Developed anti-authority streak after clashing with incompetent officers",
+			  "Walked away after black op went bad due to poor leadership",
+			  "Joined Hunt 3063-05 during Vey Expedition alongside Virago"
+			],
+			"psych": {
+			  "summary": "Adrenaline junkie and ambush predator; loyal to comrades but rejects blind obedience.",
+			  "strengths": [
+				"Close-quarters ambush",
+				"Fearless insertion tactics",
+				"Unorthodox problem-solving",
+				"High pain tolerance"
+			  ],
+			  "risks": [
+				"Hot-headed when authority clashes with common sense",
+				"Seeks adrenaline rushes even when unnecessary",
+				"Tendency to bait enemies into personal duels"
+			  ],
+			  "bonds": [
+				"Virago (survivor trust, mutual respect for defiance)",
+				"Magestrix (enjoys her chaotic charisma)",
+				"Protector (trusts her lethal precision)"
+			  ]
+			}
+		  },
+		  {
+			"name": "Lt. Ceres 'Magestrix' Centrella",
+			"role": "Raptor Lance – Shadow Hawk Monarch",
+			"origin": "Magistracy of Canopus (House Centrella)",
+			"born": "3035 (est.)",
+			"bio": [
+			  "Scion of House Centrella, served with the 2nd St. Ives Lancers",
+			  "Chafed under political expectations, sought freedom through combat",
+			  "Rescued during Hunt’s 3063-08 strike in Capellan Campaign",
+			  "Chose Hunt over House return — declared herself warrior, not pawn"
+			],
+			"psych": {
+			  "summary": "Charismatic ambusher; loves drawing blood and drawing crowds with her daring style.",
+			  "strengths": [
+				"Ambush flair",
+				"Charismatic battlefield presence",
+				"Rallies squadmates into wild attacks"
+			  ],
+			  "risks": [
+				"Thrives on being centre of attention",
+				"Never backs down from challenges",
+				"Reckless pursuit of dramatic victories"
+			  ],
+			  "bonds": [
+				"Protector (chaotic sisterhood)",
+				"Kraken (plays off his intensity)",
+				"Virago (sees her as a dark mirror of rebellion)"
+			  ]
+			}
+		  },
+		  {
+			"name": "Lt. Helena 'Protector' Calderon",
+			"role": "Raptor Lance – Shadow Hawk Ironclad",
+			"origin": "Taurian Concordat (House Calderon cadet branch)",
+			"born": "3034 (est.)",
+			"bio": [
+			  "Raised in a Calderon cadet line; bred to serve the Concordat",
+			  "Rejected the burden of family honor, craving her own path",
+			  "Served in the 2nd St. Ives Lancers until betrayal at Styk",
+			  "When rescued alongside Centrella in 3063-08, chose Hunt without hesitation"
+			],
+			"psych": {
+			  "summary": "Tactician slaughterer; calm in the kill, patient until the strike, brutal in execution.",
+			  "strengths": [
+				"Calculating tactical mind",
+				"Precision slaughter in close-range",
+				"Anchor presence in chaos"
+			  ],
+			  "risks": [
+				"Cold ruthlessness alienates allies",
+				"Overconfidence in her tactical judgment",
+				"Reluctant to disengage once she commits"
+			  ],
+			  "bonds": [
+				"Magestrix (sister of chaos)",
+				"Kraken (mutual respect for defiance)",
+				"Rei (values her decisive leadership)"
+			  ]
+			}
+		  }
+		],
+    "revenant": [
+      {
+        "name": "Captain Anha 'LeFay' Morgan",
+        "role": "Revenant CO",
+        "origin": "Rim Worlds",
+        "born": "3031 (est.)",
+        "bio": [
+          "Guerilla planner on Mechdur",
+          "Joined Hunt 3062-12"
+        ],
+        "psych": {
+          "summary": "Stoic tactician; trauma translated into discipline.",
+          "strengths": [
+            "Operational planning",
+            "Cool head",
+            "C3 exploitation"
+          ],
+          "risks": [
+            "Self-isolation",
+            "Overcommit to protect civilians"
+          ],
+          "bonds": [
+            "Crash (trust), Rei (respect)"
+          ]
+        }
+      },
+      {
+        "name": "Lt. Giselle 'Crash' Armand",
+        "role": "Revenant XO",
+        "origin": "Weldry (Magistracy training)",
+        "born": "3034 (est.)",
+        "bio": [
+          "Icebox survivor",
+          "Helped design Hunt crest"
+        ],
+        "psych": {
+          "summary": "Fierce survivor; directs pain into purpose.",
+          "strengths": [
+            "Close assault command",
+            "Morale spark",
+            "Mentors rookies"
+          ],
+          "risks": [
+            "Overextension in melee",
+            "Night terrors (managed)"
+          ],
+          "bonds": [
+            "LeFay (sister-in-arms)",
+            "Sumire & Hellion (friends)"
+          ]
+        }
+      },
+      {
+        "name": "Sgt. William 'Tango' Costa",
+        "role": "Revenant – Castor",
+        "origin": "Coromodir",
+        "born": "3036 (twin)",
+        "bio": [
+          "Street-born fighter",
+          "Loud courage, fast hands"
+        ],
+        "psych": {
+          "summary": "Bold, charismatic; thrives under pressure.",
+          "strengths": [
+            "Aggressive flanking",
+            "Pilot instinct",
+            "Squad morale"
+          ],
+          "risks": [
+            "Impulsivity",
+            "Protectiveness for brother"
+          ],
+          "bonds": [
+            "Cash (twin), Rei (idol)"
+          ]
+        }
+      },
+      {
+        "name": "Sgt. Andrew 'Cash' Costa",
+        "role": "Revenant – Pollux",
+        "origin": "Coromodir",
+        "born": "3036 (twin)",
+        "bio": [
+          "Planner twin",
+          "Quiet observer, sharp shooter"
+        ],
+        "psych": {
+          "summary": "Methodical counterweight to Tango.",
+          "strengths": [
+            "Fire discipline",
+            "C3 management",
+            "Cover tactics"
+          ],
+          "risks": [
+            "Over-caution under stress",
+            "Shared risk with Tango"
+          ],
+          "bonds": [
+            "Tango (twin), LeFay (mentor)"
+          ]
+        }
+      }
+    ]
+  },
+  "mechs": {
+	  "Reaver_Lance": [
+		{
+		  "pilot": "Reika 'Rei' Schmitt",
+		  "unit": "Marauder II 'Angau'",
+		  "mass": 100,
+		  "propulsion": {
+			"speed": "4/6",
+			"jump_jets": 4,
+			"supercharger": true
+		  },
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"Rotary_Gauss_Cannon_Spinal_Head": "Prototype 3-barrel, unstable drum",
+			"PPC_Arms": 2,
+			"Large_Laser_Arms": 2,
+			"Medium_Pulse_Laser": 4
+		  },
+		  "doctrine": [
+			"Shock decap at range",
+			"PPC follow-through",
+			"Burst fire to manage recoil"
+		  ]
+		},
+		{
+		  "pilot": "Randolph 'Tex' Checkers",
+		  "unit": "Highlander 732 'Oblige'",
+		  "mass": 90,
+		  "propulsion": {
+			"speed": "4/6",
+			"jump_jets": 6,
+			"supercharger": true
+		  },
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"Gauss_Rifle_Arm": 1,
+			"LRM20": 1,
+			"SRM6_Arm": 1,
+			"Large_Laser": 3,
+			"Small_Pulse_Laser": 3
+		  },
+		  "doctrine": [
+			"Anchor and anvil",
+			"Precision gauss strikes",
+			"Aggressive DFA when needed"
+		  ]
+		},
+		{
+		  "pilot": "Alicia 'Hellion' McEvedy",
+		  "unit": "Bullshark 'Helmaw'",
+		  "mass": 95,
+		  "propulsion": {
+			"speed": "4/6",
+			"jump_jets": 4,
+			"supercharger": true
+		  },
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"Thumper_Drum_Spinal": "6-shot revolver artillery",
+			"Ultra-AC/5_Arms": 4,
+			"Medium_Pulse_Laser": 4,
+			"SRM6": 2
+		  },
+		  "doctrine": [
+			"Breach and terror",
+			"Artillery shock → laser cleanup",
+			"Supports Scrub in close combat when Thumper is dry"
+		  ]
+		},
+		{
+		  "pilot": "Abe 'Scrub' Chung",
+		  "unit": "King Crab 'Flatline'",
+		  "mass": 100,
+		  "propulsion": {
+			"speed": "3/5",
+			"jump_jets": 4,
+			"supercharger": true
+		  },
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"Ultra-AC/20_Arms": 2,
+			"PPC": 1,
+			"Large_Laser": 3,
+			"LRM20": 1,
+			"Snip_Snap_Claws": true
+		  },
+		  "doctrine": [
+			"Close and amputate",
+			"Clinical dismemberment",
+			"Psych shock"
+		  ]
+		}
+	  ],
+	  "Revenant_Lance": [
+		{
+		  "pilot": "Captain Anha Morgan 'LeFay'",
+		  "unit": "Black Knight 'Hexline'",
+		  "mass": 75,
+		  "c3": true,
+		  "jump_jets": 4,
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"PPC": 2,
+			"LRM20": 2,
+			"Medium_Laser": 4
+		  },
+		  "role": "CO; standoff control"
+		},
+		{
+		  "pilot": "Lt. Giselle 'Crash' Armand",
+		  "unit": "Black Knight 'Breaker'",
+		  "mass": 75,
+		  "c3": true,
+		  "jump_jets": 4,
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"Heavy_Large_Laser": 2,
+			"Medium_Pulse_Laser": 4,
+			"SRM6": 2,
+			"Armored_Shoulders": true
+		  },
+		  "role": "XO; melee/charge specialist"
+		},
+		{
+		  "pilot": "Sgt. William 'Tango' Costa",
+		  "unit": "Black Knight 'Castor'",
+		  "mass": 75,
+		  "c3": true,
+		  "jump_jets": 4,
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"PPC": 2,
+			"Heavy_Large_Laser": 1,
+			"Medium_Laser": 4,
+			"LRM15": 1
+		  },
+		  "role": "Assault skirmisher; bold"
+		},
+		{
+		  "pilot": "Sgt. Andrew 'Cash' Costa",
+		  "unit": "Black Knight 'Pollux'",
+		  "mass": 75,
+		  "c3": true,
+		  "jump_jets": 4,
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"PPC": 2,
+			"Heavy_Large_Laser": 1,
+			"Medium_Laser": 4,
+			"LRM15": 1
+		  },
+		  "role": "Assault skirmisher; control twin"
+		}
+	  ],
+	  "Raptor_Lance": [
+		{
+		  "pilot": "Lt. Rhea 'Virago' Takemura",
+		  "unit": "Shadow Hawk 'Kurohane'",
+		  "mass": 55,
+		  "c3": true,
+		  "supercharger": true,
+		  "jump_jets": 5,
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"Snub_PPC": 1,
+			"Medium_Pulse_Laser": 4,
+			"SRM6": 2
+		  },
+		  "role": "CO; ambush predator, up-close finisher"
+		},
+		{
+		  "pilot": "Sgt. Thane 'Kraken' Bennett",
+		  "unit": "Shadow Hawk 'Clawrider'",
+		  "mass": 55,
+		  "c3": true,
+		  "supercharger": true,
+		  "jump_jets": 5,
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"Snub_PPC": 1,
+			"Medium_Pulse_Laser": 4,
+			"SRM6": 2
+		  },
+		  "role": "XO; shock ambusher, melee bruiser"
+		},
+		{
+		  "pilot": "Lt. Ceres 'Magestrix' Centrella",
+		  "unit": "Shadow Hawk 'Monarch'",
+		  "mass": 55,
+		  "c3": true,
+		  "supercharger": true,
+		  "jump_jets": 5,
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"ER_PPC": 1,
+			"Medium_Pulse_Laser": 4,
+			"SRM6": 2
+		  },
+		  "role": "Charismatic ambusher; rallies squad with daring strikes"
+		},
+		{
+		  "pilot": "Lt. Helena 'Protector' Calderon",
+		  "unit": "Shadow Hawk 'Ironclad'",
+		  "mass": 55,
+		  "c3": true,
+		  "supercharger": true,
+		  "jump_jets": 5,
+		  "armor": "Chameleon_Armor_Systems",
+		  "subsystem": "HEWAR",
+		  "weapons": {
+			"ER_PPC": 1,
+			"Medium_Pulse_Laser": 4,
+			"SRM6": 2
+		  },
+		  "role": "Tactician slaughterer; precise, brutal execution"
+		}
+	  ]
+	},
+  "doctrine": {
+	  "combat": [
+		"Seed reconnaissance with upgraded DAYSTROM buoys, drones, and HEWAR ghost signatures",
+		"Disorient enemy sensors with HEWAR overlays + Chameleon forward lances",
+		"Create breach with Helmaw or DFA shock under sensor blackout",
+		"Angau executes decapitation with Rotary Gauss bursts at key command nodes",
+		"Flatline delivers shock-rip AC/20 bonanza — the 'snip-snap' double claw strike that erases enemy anchors",
+		"Oblige anchors; Revenant smashes through; Raptor circles and ambushes; Flatline closes and finishes at point-blank"
+	  ],
+	  "rules_of_engagement": [
+		"No strikes on hospitals/schools",
+		"Surrendered pilots are protected",
+		"Slaver units receive no quarter if resisting",
+		"HEWAR deception must never target civilian distress bands"
+	  ],
+	  "training": {
+		"Rei_regimen": "Daily 'suicide sets' + sparring; mech sim decap drills under HEWAR interference",
+		"Tex_methods": "Load-carry circuits; jump-jet balance work; simulated zero-G boarding",
+		"Revenant_drills": "C3 sync, twin-flank tactics (Castor/Pollux), Crash charge calls",
+		"Raptor_drills": "Ambushes, rapid circling, destruction of fleeing enemies, anti-air overwatch, Chameleon ghost drills",
+		"Flatline_drills": "Shock AC/20 'snip-snap' execution, rip-and-tear close assaults",
+		"Leopard_training": "Perfect hot-drops, precision bombing runs, and 'three claws in the sky' psychological maneuver"
+	  }
+	},
+	"finances": {
+	  "treasury_cbills": 184000000,
+	  "salvage_bank": [
+		"Field Salvage caches from multiple campaigns",
+		"Black Market access secured via Canopian/St. Ives intermediaries",
+		"Chameleon Armor System Fabricator (SLS Kingstone)",
+		"HEWAR projector arrays (fabricated aboard Echo)"
+	  ],
+	  "logistics": {
+		"ammo": "Replenished",
+		"spares": "High",
+		"fuel": "High",
+		"exotics": "Stable stockpile for HEWAR/Chameleon production"
+	  }
+	},
+	"systems": {
+	  "DAYSTROM": {
+		"doctrine": [
+		  "Seed → Shadow → Shatter → Sweep"
+		],
+		"inputs": [
+		  "Passive RF/IR/optical",
+		  "Micro-lidar swarms",
+		  "KF-ripple heuristics",
+		  "Box drones",
+		  "HEWAR ghost overlays",
+		  "Chameleon armor feedback loops"
+		],
+		"drone_types": {
+		  "Matchstick": "Passive scout; now mesh-linked with ghost overlays",
+		  "Brick": "Relay; doubles as HEWAR node",
+		  "Whisper": "Mine/debris mapper with spoofing modules",
+		  "Lantern": "Active decoy; projects false lances and bogus heat signatures",
+		  "Shade": "New insertion drone, projects Chameleon ghost fields"
+		}
+	  },
+	  "HEWAR": {
+		"full_name": "Hellion Electronic WArfare Rig",
+		"origin": "Wild Hunt innovation, built aboard Echo",
+		"description": "Fusion of ECM and Ferro-Magnetic Control Systems, producing sensor ghosts, false echoes, and psychological disruption.",
+		"modes": {
+		  "Normal": "Surrounds the field in ghost pings; disguises visual, LADAR, LIDAR, radar, and sensor signatures.",
+		  "Vomit": "Exaggerated Ferro-Magnetic projection — floods the battlespace with chaotic signals, overloading enemy sense-making; terrifying psychological effect."
+		},
+		"psychological_factor": "Three claws in the sky — HEWAR/Chameleon-fitted Leopards projected as ghost-shadows above, searing the image of the Hunt into the enemy’s mind."
+	  },
+	  "Chameleon_Armor_Systems": {
+		"description": "Adaptive optical/thermal camouflage plating fitted to select Raptor and Revenant mechs, plus Hunt dropships.",
+		"capabilities": [
+		  "Stealth effect improves at high speeds — blurring visual/radar/thermal profiles",
+		  "Heat profile bleed-off into HEWAR nets",
+		  "DAYSTROM integration for layered ambushes"
+		],
+		"limitations": [
+		  "High maintenance burden",
+		  "Armor lattice stress under heavy fire",
+		  "Still vulnerable to massed multispectrum sweeps"
+		]
+	  }
+	},
+	"kill_lines": {
+	  "Reika 'Rei' Schmitt": [
+		"Assumptions are the mother of all fuck-ups.",
+		"You exist because they allow it, and you will end because they demand it.",
+		"The Hunt doesn’t chase. It ends.",
+		"I don’t promise death. I deliver it.",
+		"History won’t remember you. I will — as a mistake.",
+		"Your time ran out the moment you stood against the Hunt."
+	  ],
+	  "Randolph 'Tex' Checkers": [
+		"Congratulations — you’re now part of the terrain.",
+		"Gravity always wins.",
+		"Fair fight’s over. Mine begins.",
+		"Tell the Devil Tex sent you.",
+		"I dug myself out of my grave to put you in yours.",
+		"Looks like I’ll need another cup of coffee."
+	  ],
+	  "Alicia 'Hellion' McEvedy": [
+		"YES! Fuel for the fire!",
+		"BOOM! And that’s why I don’t do subtle.",
+		"Welcome to crater class.",
+		"Say hi to the debris for me!",
+		"Kaboom therapy — works every time."
+	  ],
+	  "Abe 'Scrub' Chung": [
+		"Time of death: now.",
+		"No pulse. No surprise.",
+		"Stabilized — permanently.",
+		"That infection won’t spread anymore.",
+		"The cure was amputation. Applied."
+	  ],
+	  "Anha 'LeFay' Morgan": [
+		"Your fate was written in the smoke.",
+		"I cast you out — from life itself.",
+		"The stars whispered your end, and I obeyed.",
+		"Another soul for the pyre.",
+		"Hex complete. Silence follows."
+	  ],
+	  "Giselle 'Crash' Armand": [
+		"BEEP BEEP, MOTHERFUCKER!",
+		"Break it? No — I shatter it.",
+		"Come closer. I dare you.",
+		"That crunch? That was your last breath.",
+		"Breaker doesn’t knock. She rams."
+	  ],
+	  "William 'Tango' Costa": [
+		"Last dance is mine!",
+		"You hear that? That’s your curtain call.",
+		"Come on, smile while you die!",
+		"Show’s over. I win.",
+		"Fast hands, faster kill."
+	  ],
+	  "Andrew 'Cash' Costa": [
+		"Correction applied. You’re gone.",
+		"Silent shot. Silent grave.",
+		"Measured once. Cut forever.",
+		"Your last mistake was thinking I’d miss.",
+		"Tango dances. I cash you out."
+	  ],
+	  "Rhea 'Virago' Takamura": [
+		"What a beautiful day… for a war.",
+		"Curtain falls. Bow denied.",
+		"The blade writes your ending.",
+		"Your audience is gone. Only silence claps.",
+		"Final act complete."
+	  ],
+	  "Thane 'Kraken' Bennett": [
+		"Knock knock! Death’s here.",
+		"Door breached. Head too.",
+		"I live for this rush. You? Not so much.",
+		"Bang bang — who’s laughing now?",
+		"If it bleeds, I’m faster."
+	  ],
+	  "Ceres 'Magestrix' Centrella": [
+		"Bow before the grave.",
+		"Dethroned — permanently.",
+		"Regicide is my pastime.",
+		"Your crown was dust already.",
+		"Consider yourself erased from history.",
+		"The Queen strikes first..."
+	  ],
+	  "Helena 'Protector' Calderon": [
+		"You poke the bull, you get the horns.",
+		"Concordat justice: final.",
+		"Strong back, stronger death.",
+		"Horn first, words later.",
+		"Bull’s charge doesn’t stop. Neither do I.",
+		"...and the Bull makes it final."
+	  ]
+	},
+
+	"duo_kill_lines": {
+	  "Ceres+Helena": [
+		"Queens rule. Bulls endure.",
+		"The crown burns. And the horns rise.",
+		"I open the wound. I drive it deeper."
+	  ],
+	  "Tango+Cash": [
+		"Fast hands, faster kill. Slow aim, perfect grave.",
+		"I light it up! …and I shut it down.",
+		"Your last dance is mine. …and I play the final note."
+	  ],
+	  "Hellion+Scrub": [
+		"BOOM! Therapy works every time! …That's not therapy.",
+		"Fuel for the fire! …Ashes for the autopsy.",
+		"Say hi to the crater! …I'm going to need more body bags."
+	  ]
+	},
+  "operations": [
+    {
+      "date": "3059-02",
+      "name": "Founding Contract – 'Grey Meadow'",
+      "location": "Axylus Spur (Periphery)",
+      "contractor": "Local trade compact",
+      "type": "Convoy escort",
+      "opfor": "Pirate light lance + gunboats",
+      "summary": "First Hunt contract post-formation; Rei & Tex only. Clean escort, no civilian losses.",
+      "outcome": "Success; reputation seed planted",
+      "payout": "75,000 + light salvage",
+      "notes": ["Hellion observed from rival bay; recruited later"]
+    },
+    {
+      "date": "3059-05",
+      "name": "Rust Rats",
+      "location": "Zemkay Yards",
+      "contractor": "Scrap guild",
+      "type": "Salvage protection",
+      "opfor": "2 pirate hovercraft + 6 infantry",
+      "summary": "Keep vultures off a scrapyard. Pirates try to tow a half-dismantled Cicada; Tex plants the Centurion on the flatbed until they run.",
+      "outcome": "Scrapyard secured; Cicada retained by guild",
+      "payout": "50,000 + spare actuators",
+      "notes": ["Yang barters future repair hours for coffee"]
+    },
+    {
+      "date": "3059-06",
+      "name": "Coffee & Goats",
+      "location": "Sargon IV",
+      "contractor": "Merchant hauler co-op",
+      "type": "Pirate shipyard strike",
+      "opfor": "Pirate gunships + militia lance",
+      "summary": "Hot-drop on shipyard. Tex detours under fire to rescue goats—local coffee-bean farmer trades only in goats. Absurd, successful.",
+      "outcome": "Shipyard neutralized; goats and beans secured",
+      "payout": "200,000 + half salvage",
+      "notes": ["Origin of the Hunt’s morning coffee ritual"]
+    },
+    {
+      "date": "3059-07",
+      "name": "Goose Chase",
+      "location": "Malik’s Reach",
+      "contractor": "Local merchant",
+      "type": "Cargo retrieval",
+      "opfor": "Bandit skimmer squad",
+      "summary": "‘Precious livestock’ turns out to be geese. Crates burst mid-firefight; dropship bay becomes a honking stampede.",
+      "outcome": "Bandits routed; cargo mostly recovered",
+      "payout": "90,000 + favor tokens",
+      "notes": ["‘Wild Goose Hunt’ becomes Wild Hunt running joke (later)"]
+    },
+    {
+      "date": "3059-09",
+      "name": "Hot Tin Roof",
+      "location": "Keller Station",
+      "contractor": "Independent trader collective",
+      "type": "Dock defense",
+      "opfor": "Pirate boarding squad",
+      "summary": "Pirates try to torch a fuel depot. Rei pursues across rooftops in a vac-suit; Hellion (unofficial) turns sprinklers into fire cannons.",
+      "outcome": "Dockyard preserved",
+      "payout": "110,000 + refuel credit",
+      "notes": ["First Rei–Hellion side-by-side action pre-recruitment"]
+    },
+    {
+      "date": "3059-10",
+      "name": "Wreckers at Borgan's Rim",
+      "location": "Borgan's Rim",
+      "contractor": "Indep. miners union",
+      "type": "Strikebreaking prevention",
+      "opfor": "Corporate hired guns (half-lance)",
+      "summary": "Prevented corporate 'accident'; Hellion joined after MacGyvering turrets.",
+      "outcome": "Success; new hire (Hellion)",
+      "payout": "120,000 + favors",
+      "notes": ["Yang meets Hunt on this job; begins occasional repairs"]
+    },
+    {
+      "date": "3060-01",
+      "name": "Spare Parts & Starlight",
+      "location": "Outer Rim waystation",
+      "contractor": "Self-directed",
+      "type": "Derelict salvage raid",
+      "opfor": "Aged turrets + rustbucket tanks",
+      "summary": "Derelict’s defenses wake and maul the Leopard’s paint. Yang solar-patches systems with expletives and duct tape.",
+      "outcome": "Station stripped; prefab mech-bay kit assembled",
+      "payout": "Salvage only",
+      "notes": ["Prefab bay stored until Echo acquisition (3060-08)"]
+    },
+    {
+      "date": "3060-03",
+      "name": "Bloody Glass",
+      "location": "Nassir's Belt",
+      "contractor": "Refinery co-op",
+      "type": "Station defense",
+      "opfor": "Pirate boarding crews + 2 light mechs",
+      "summary": "Scrub hired as contract medic; suits up when pilots wounded; wins first mech duel.",
+      "outcome": "Success; Scrub hired full-time",
+      "payout": "150,000 + med bay endowment",
+      "notes": ["DAYSTROM seed idea born from sensor blindspots"]
+    },
+    {
+      "date": "3060-05",
+      "name": "Whiskey Run",
+      "location": "Dravann Belt",
+      "contractor": "Smuggler syndicate (off-books)",
+      "type": "Escort / blockade run",
+      "opfor": "2 corporate interceptors",
+      "summary": "Cargo is whisky barrels. ‘Surrender?’ — ‘Only after last call.’ Interceptors trashed; cargo intact.",
+      "outcome": "Run completed; minor PR heat",
+      "payout": "150,000 + whisky crates",
+      "notes": ["Later leverage to grease a Combine clerk"]
+    },
+    {
+      "date": "3060-07",
+      "name": "Bitter Harvest",
+      "location": "Ronan’s Drift",
+      "contractor": "Farming collective",
+      "type": "Convoy defense",
+      "opfor": "Raider band (mixed armor/mechs)",
+      "summary": "Tex bolts a turret to a tractor; Hellion re-wires sprayers as flamers. Raiders panic and break.",
+      "outcome": "Fields and convoys saved",
+      "payout": "180,000 + surplus grain",
+      "notes": ["Grain later traded for PPC capacitors"]
+    },
+    {
+      "date": "3060-08",
+      "name": "Echo Acquisition & Refit",
+      "location": "Fronc VI Moon",
+      "contractor": "Fronc Marshals",
+      "type": "Pirate base strike",
+      "opfor": "Pirate lance + armor",
+      "summary": "One moon in the dead planet Fronc VI had the Echo stopped on a crater; Pirates killed; Echo retrieved and launched into space; Farah begins DAYSTROM build; Sumire takes helm.",
+      "outcome": "Operational HQ online",
+      "payout": "300,000 + half-salvage",
+      "notes": ["Hydroponics plan sketched; Detroit becomes staging"]
+    },
+    {
+      "date": "3060-09",
+      "name": "Operation Freezerburn",
+      "location": "Iago Ice Mines",
+      "contractor": "Frozen goods cartel",
+      "type": "Facility defense",
+      "opfor": "Pirate lance + hovercraft",
+      "summary": "Fight inside collapsing ice tunnels. Scrub pratfalls his way to a clean headcap.",
+      "outcome": "Facility defended",
+      "payout": "220,000 + cryo-coolant reserves",
+      "notes": ["Coolant later used for Echo reactor boost"]
+    },
+    {
+      "date": "3061-01",
+      "name": "Dead Man’s Kettle",
+      "location": "Asteroid refinery",
+      "contractor": "Fringe guild",
+      "type": "Facility seizure",
+      "opfor": "Pirate security company",
+      "summary": "Coolant leak mid-brawl; Rei jury-rigs a ‘kettle’ from reactor piping to brew battlefield coffee.",
+      "outcome": "Refinery taken intact",
+      "payout": "300,000 + 30t refined germanium",
+      "notes": ["Morale story retold forever after"]
+    },
+    {
+      "date": "3061-02",
+      "name": "Silent Harbor",
+      "location": "Itrom Anchorage",
+      "contractor": "Independent port authority",
+      "type": "Anti-piracy",
+      "opfor": "Corsair band (company elements)",
+      "summary": "First multi-lance coordination (auxiliaries). Civilians evacuated; docks saved.",
+      "outcome": "Success; heavy wear on gear",
+      "payout": "320,000 + salvage",
+      "notes": ["Raiju hears rumors of 'surgical mercs' from Itrom, knows who they are"]
+    },
+    {
+      "date": "3061-03",
+      "name": "Iron Harbor",
+      "location": "Aea Docks",
+      "contractor": "Taurian Concordat Port Authority",
+      "type": "Dock defense",
+      "opfor": "Smuggler battalion masquerading as pirates",
+      "summary": "Hunt and Taurian auxiliaries coordinated to hold Aea’s orbital docks. Smugglers revealed as rogue Taurian elements.",
+      "outcome": "Docks preserved; smugglers exposed",
+      "payout": "400,000 + half-salvage",
+      "notes": ["First formal Taurian liaison: Major Kazuhiro Delaine"]
+    },
+    {
+      "date": "3061-04",
+      "name": "Cindral’s Run",
+      "location": "Cindral Belt",
+      "contractor": "Magistracy Intelligence Ministry",
+      "type": "Convoy escort (classified cargo)",
+      "opfor": "Shadow pirate flotilla (1 dropship, 2 lances)",
+      "summary": "Convoy revealed to be carrying prototype jump-drive cores. Hunt executes hammer-and-anvil tactics.",
+      "outcome": "Convoy preserved",
+      "payout": "500,000 + intel favors",
+      "notes": ["Liaison: Adept Serina Callas; recurring Canopian contact"]
+    },
+    {
+      "date": "3061-06",
+      "name": "Dancing with Dust",
+      "location": "Unnamed periphery world",
+      "contractor": "Miners’ council",
+      "type": "Escort + raid",
+      "opfor": "Pirate hover battalion",
+      "summary": "Zero vis dust storm. Hellion improvises with headlamps and glow paint; pirates routed in confusion.",
+      "outcome": "Convoys saved; hover assets captured",
+      "payout": "250,000 + hovercraft salvage",
+      "notes": ["Crash: ‘Biggest bumper-car fight in history.’"]
+    },
+    {
+      "date": "3061-07",
+      "name": "Operation Glass Veil",
+      "location": "Parker’s Rift",
+      "contractor": "Federated Suns (MIIO cut-out)",
+      "type": "Recon in force / denial",
+      "opfor": "Pirate lance + Capellan smugglers",
+      "summary": "Hunt infiltrates Rift station under ECM; evidence of Capellan support secured.",
+      "outcome": "Station destroyed; intel turned over",
+      "payout": "450,000 + salvage rights",
+      "notes": ["Liaison: Captain Elena Murchison, MIIO"]
+    },
+    {
+      "date": "3061-09",
+      "name": "Ashen Crown",
+      "location": "Cate’s Drift",
+      "contractor": "Magistracy Defense Liaison (Sandra Centrella’s office)",
+      "type": "Counter-insurgency",
+      "opfor": "Terrorist star cell (company strength)",
+      "summary": "Hunt drops directly on insurgent HQ, surgical strikes prevent civilian bloodbath.",
+      "outcome": "Network dismantled",
+      "payout": "600,000 + 50% salvage",
+      "notes": ["Liaison: Colonel Vey Ardan; Sandra Centrella commendation","Higlander 732b salvaged"]
+    },
+    {
+      "date": "3061-10",
+      "name": "Wolf’s Smile",
+      "location": "Liu's Chain",
+      "contractor": "Shugo R. Yamagichi (Combine liaison)",
+      "type": "Escort/ambush counter",
+      "opfor": "Unknown raiders",
+      "summary": "First 'Bob' contract; subtle ISF undertone. The hints line up just right.",
+      "outcome": "Success; relationship established",
+      "payout": "240,000 + intel favors",
+      "notes": ["Sets stage for Tarragona Prime job"]
+    },
+	{
+      "date": "3062-01",
+      "name": "Dark Coronation",
+      "location": "Coromodir",
+      "contractor": "Aurigan Coalition (Raiju Montgomery)",
+      "type": "Escort",
+      "opfor": "Directorate Forces",
+      "summary": "Raiju needed trustworthy people, hires old protéges; Escort to Kamea Coronation turns dire; Directorate Coup",
+      "outcome": "Directorate thinks Kamea Arano died",
+      "payout": "—",
+      "notes": ["Raiju Montgomery died to make possible escape of Wild Hunt lance and Kamea Arano"]
+    },
+    {
+      "date": "3062-02",
+      "name": "Rescue at Tarragona Prime",
+      "location": "Tarragona Prime",
+      "contractor": "Shugo R. Yamagichi (DCMS)",
+      "type": "Rescue / base raid",
+      "opfor": "Heiss Ventures Zeta + turrets",
+      "summary": "Split-vector assault; Capt. Kuzo Yamada extracted; Hellion steals mainframe copy.",
+      "outcome": "Success; Heiss vows revenge",
+      "payout": "600,000 + 50% salvage",
+      "notes": []
+    },
+    {
+      "date": "3062-02 (late)",
+      "name": "Portland Warehouse War",
+      "location": "Portland North Continent",
+      "contractor": "Self-directed",
+      "type": "Black raid",
+      "opfor": "Heiss Zeta (2 lances) + Bounty Hunter henchmen",
+      "summary": "Refused Hunter stand-down; wrecked both; Hunter leaves Bullshark pallets as 'gift'.",
+      "outcome": "Success; Bullshark chassis secured",
+      "payout": "Exotic salvage",
+      "notes": []
+    },
+    {
+      "date": "3062-03",
+      "name": "Chandan IV – Ash Canyons",
+      "location": "Chandan IV",
+      "contractor": "Local Government",
+      "type": "Seek and Destroy",
+      "opfor": "Pirate company + armor",
+      "summary": "DAYSTROM fixes hideouts; Tex DFA after coffee spill; total wipe.",
+      "outcome": "Success; week-long salvage",
+      "payout": "500,000 + full salvage",
+      "notes": []
+    },
+    {
+      "date": "3062-04→3062-06",
+      "name": "Cate’s Hold Counter-Terror",
+      "location": "Cate’s Hold",
+      "contractor": "Magistracy (Sandra Centrella)",
+      "type": "Extended campaign",
+      "opfor": "Magistracy Star (2 companies + MAD-II)",
+      "summary": "Rei decaps MAD-II leader mid-quip; aquifer crisis solved by solo breach; medal + 100% bonus.",
+      "outcome": "Network dismantled",
+      "payout": "1.5M + 50% salvage + 100% bonus",
+      "notes": ["Marauder II salvaged, for future Rei use"]
+    },
+    {
+      "date": "3062-08",
+      "name": "McEvan’s Sacrifice – SLDF Cache",
+      "location": "Captured solar-orbit moon",
+      "contractor": "House Madeira",
+      "type": "Cache recovery",
+      "opfor": "Automated drone armor (~30)",
+      "summary": "Hot drop; drones destroyed; underground SLDF base found; Gauss Rotary Cannon prototype secured.",
+      "outcome": "Cache secured; 15 Leopard lifts",
+      "payout": "2M + 5% formal salvage",
+      "notes": ["Marauder II finally ready"]
+    },
+    {
+      "date": "3062-08 (late)",
+      "name": "Detroit – The Forge",
+      "location": "Detroit",
+      "contractor": "Coalition Restoration",
+      "type": "Delivery / reinforcement",
+      "opfor": "N/A",
+      "summary": "SLDF battalion delivered; Angau fitted with Rotary Gauss; army morale spike.",
+      "outcome": "Coalition legitimized",
+      "payout": "—",
+      "notes": []
+    },
+    {
+      "date": "3062-09",
+      "name": "Weldry – The Icebox",
+      "location": "Weldry III",
+      "contractor": "Coalition Restoration",
+      "type": "Prison liberation",
+      "opfor": "Directorate garrison company + armor",
+      "summary": "Helmaw opens escape corridor; Angau storm; hundreds freed; Kamea returns to public stage.",
+      "outcome": "Weldry freed",
+      "payout": "2.5M + full salvage",
+      "notes": []
+    },
+    {
+      "date": "3062-09 (late)",
+      "name": "Panzyr – Starport Seizure",
+      "location": "Panzyr Prime",
+      "contractor": "Coalition Restoration",
+      "type": "Starport capture",
+      "opfor": "Directorate company + ~30 armor + turrets",
+      "summary": "Skid threads debris with no ATC; Hunt drops on pad; port seized for landings.",
+      "outcome": "Panzyr falls",
+      "payout": "4M + full salvage",
+      "notes": []
+    },
+    {
+      "date": "3062-10",
+      "name": "Smithon – Supply Hubs",
+      "location": "Smithon",
+      "contractor": "Coalition Restoration",
+      "type": "Army v Army",
+      "opfor": "Directorate + Taurian elements; Victoria Espinosa (King Crab)",
+      "summary": "Scrub dismantles legs; Victoria captured; Taurian involvement exposed; Gregor Nelves KIA by Rei.",
+      "outcome": "Supply seized; propaganda blow",
+      "payout": "5M + 50% salvage",
+      "notes": ["King Crab with Snip Snap Claws salvaged"]
+    },
+    {
+      "date": "3062-11",
+      "name": "Mechdur – Industrial Heart",
+      "location": "Mechdur",
+      "contractor": "Coalition Restoration",
+      "type": "Planetary assault",
+      "opfor": "Directorate regiment",
+      "summary": "Militia defect; Hunt breach; regiment routed; factories reclaimed from slavery.",
+      "outcome": "Mechdur liberated",
+      "payout": "5M + 50% salvage",
+      "notes": []
+    },
+    {
+      "date": "3062-12",
+      "name": "Coromodir – Battle of Raiju",
+      "location": "Coromodir (Raiju Fields)",
+      "contractor": "Coalition Restoration",
+      "type": "Assassination defense",
+      "opfor": "Taurian veteran battalion (ret. Col. Francis Nelves, Cyclops)",
+      "summary": "One lance vs one battalion; Angau kills Nelves; battalion annihilated; Kamea saved.",
+      "outcome": "Restoration secured",
+      "payout": "5M + 50% salvage",
+      "notes": ["First time the lance was Angau, Oblige, Helmaw and Flatline"]
+    },
+    {
+      "date": "3062-12 (late)",
+      "name": "Coromodir Coronation",
+      "location": "Coromodir Palace",
+      "contractor": "Lady Kamea Arano",
+      "type": "Political",
+      "opfor": "N/A",
+      "summary": "Kamea crowned; offers Royal Guard role; Rei declines; Revenant Lance formed; crest designed.",
+      "outcome": "20M paid; expansion funded",
+      "payout": "20M + salvage rights",
+      "notes": []
+    },
+    {
+      "date": "3063-01",
+      "name": "Detroit Campaign",
+      "location": "Detroit System, Aurigan Periphery",
+      "contractor": "Local Government",
+      "type": "Defense",
+      "opfor": "Pirate Battalion",
+      "summary": "3-day staged op; pirates annihilated under political cameras, Hunt imagery broadcast sector-wide.",
+      "outcome": "Success; reputation spread",
+      "payout": "Local Gov contract; half-salvage",
+      "notes": ["Symbolic use of Wild Hunt iconography"]
+    },
+    {
+      "date": "3063-02",
+      "name": "Regis Roost Intervention",
+      "location": "Regis Roost I, Aurigan Coalition",
+      "contractor": "Coalition Contract",
+      "type": "Decapitation strike",
+      "opfor": "Pirate Warlord Battalion",
+      "summary": "Pirate forces routed; Aurigan militia stabilized.",
+      "outcome": "Success",
+      "payout": "1.5M + half-salvage",
+      "notes": ["Sumire/Farah upgrade Echo engines"]
+    },
+    {
+      "date": "3063-03",
+      "name": "Aea III Rogue Battalion",
+      "location": "Aea System, Coalition-Taurian border",
+      "contractor": "Taurian Concordat Covert",
+      "type": "Neutralize rogue battalion",
+      "opfor": "Rogue Taurian Battalion",
+      "summary": "Overlord captured intact; battalion destroyed.",
+      "outcome": "Success",
+      "payout": "4M + half-salvage",
+      "notes": ["Tex wit, Hellion demo runs, APC sweep"]
+    },
+    {
+      "date": "3063-04",
+      "name": "Bromhead Defense",
+      "location": "Bromhead VI, FedSuns",
+      "contractor": "Temporary Garrison/Defense",
+      "type": "Defense",
+      "opfor": "Capellan raiders, then surprise Taurian Battalion",
+      "summary": "Defended world, annihilated Taurians, deterred Capellan pirates.",
+      "outcome": "Success",
+      "payout": "4M + half-salvage (Overlord gifted to Bromhead)",
+      "notes": ["Rei one-liner: 'This is your best? No wonder I don’t need a battalion.'"]
+    },
+    {
+      "date": "3063-05",
+      "name": "Vey Expedition",
+      "location": "Vey IV, deep periphery",
+      "contractor": "Interstellar Expeditions",
+      "type": "Escort excavation",
+      "opfor": "Cult battalion w/ Jumpship",
+      "summary": "Cult annihilated in Whistler minefield trap; IE recovered archives/base.",
+      "outcome": "Success",
+      "payout": "2.5M + full salvage",
+      "notes": ["Virago/Kraken recruited; Banshee Worth joins"]
+    },
+    {
+      "date": "3063-06",
+      "name": "Hel Discovery",
+      "location": "System dubbed Hel",
+      "contractor": "Aurigan Coalition Intelligence",
+      "type": "Investigation",
+      "opfor": "Ferro-magnetic storm (environment)",
+      "summary": "SLDF Luxor-class Cruiser + Gotha wing found; fabrication unit secured.",
+      "outcome": "Success; Cruiser + Gotha Wing delivered to the Aurigan Coalition",
+      "payout": "3M (fab unit kept secretly)",
+      "notes": ["Hellion conceives HEWAR tech; secrecy pact with Madeira to delete Hel's coordinates"]
+    },
+    {
+      "date": "3063-08",
+      "name": "Capellan Campaign Begins",
+      "location": "Capellan Confederation space",
+      "contractor": "St. Ives Compact (Candace Liao)",
+      "type": "Multi-ops campaign",
+      "opfor": "Capellan regiments, Warrior Houses, Taurian Jaegers",
+      "summary": "Xin Sheng collapsed; Confederation bled of logistics and will; Wild Hunt is Sphere famous; St. Ives Compact wins war",
+      "outcome": "Success",
+      "payout": "100M + half-salvage",
+      "notes": ["Battles: Wright, Betelgeuse, Grand Base, Warlock, Styk, Sian raid; Daughters of Chaos, Ceres 'Magestrix' Centrella and Helena 'Protector' Calderon join and fill Raptor Lance"]
+    },
+    {
+      "date": "3063-11",
+      "name": "Detroit Defense",
+      "location": "Detroit",
+      "contractor": "Aurigan + Magistracy",
+      "type": "Defense",
+      "opfor": "Capellan loyalist battalion",
+      "summary": "Raid repelled brutally; Detroit later joins Aurigan Coalition.",
+      "outcome": "Success",
+      "payout": "Standard contract",
+      "notes": []
+    },
+    {
+      "date": "3063-12→3064-05",
+      "name": "Alliance Expansion Operations",
+      "location": "Aurigan/Canopian border expanse",
+      "contractor": "Joint Aurigan–Magistracy",
+      "type": "Campaign",
+      "opfor": "Pirates, raiders, Capellan loyalists",
+      "summary": "Multiple worlds join Alliance; three-claw symbol forged.",
+      "outcome": "Success",
+      "payout": "Political capital, salvage",
+      "notes": ["Alliance of Aurigans, Magistracy, St. Ives, with Hunt mask beneath"]
+    }
+  ],
+  "timeline": [
+    "3059-02 — Founding Contract – 'Grey Meadow' (Axylus Spur (Periphery))",
+    "3059-05 — Rust Rats (Zemkay Yards)",
+    "3059-06 — Coffee & Goats (Sargon IV)",
+    "3059-07 — Goose Chase (Malik’s Reach)",
+    "3059-09 — Hot Tin Roof (Keller Station)",
+    "3059-10 — Wreckers at Borgan's Rim (Borgan's Rim)",
+    "3060-01 — Spare Parts & Starlight (Outer Rim waystation)",
+    "3060-03 — Bloody Glass (Nassir's Belt)",
+    "3060-05 — Whiskey Run (Dravann Belt)",
+    "3060-07 — Bitter Harvest (Ronan’s Drift)",
+    "3060-08 — Echo Acquisition & Refit (Detroit Yards)",
+    "3060-09 — Operation Freezerburn (Iago Ice Mines)",
+    "3061-01 — Dead Man’s Kettle (Asteroid refinery)",
+    "3061-02 — Silent Harbor (Itrom Anchorage)",
+    "3061-03 — Iron Harbor (Aea Docks)",
+    "3061-04 — Cindral’s Run (Cindral Belt)",
+    "3061-06 — Dancing with Dust (Unnamed periphery world)",
+    "3061-07 — Operation Glass Veil (Parker’s Rift)",
+    "3061-09 — Ashen Crown (Cate’s Drift)",
+    "3061-10 — Wolf's Smile (Liu’s Chain)",
+    "3062-02 — Rescue at Tarragona Prime (Tarragona Prime)",
+    "3062-02 (late) — Portland Warehouse War (Portland North Continent)",
+    "3062-03 — Chandan IV – Ash Canyons (Chandan IV)",
+    "3062-04→3062-06 — Cate’s Hold Counter-Terror (Cate’s Hold)",
+    "3062-08 — McEvan’s Sacrifice – SLDF Cache (Captured solar-orbit moon)",
+    "3062-08 (late) — Detroit – The Forge (Detroit)",
+    "3062-09 — Weldry – The Icebox (Weldry III)",
+    "3062-09 (late) — Panzyr – Starport Seizure (Panzyr Prime)",
+    "3062-10 — Smithon – Supply Hubs (Smithon)",
+    "3062-11 — Mechdur – Industrial Heart (Mechdur)",
+    "3062-12 — Coromodir – Battle of Raiju (Coromodir (Raiju Fields))",
+    "3062-12 (late) — Coromodir Coronation (Coromodir Palace)",
+    "3063-01 — Detroit Campaign (Detroit System, Aurigan Periphery)",
+    "3063-02 — Regis Roost Intervention (Regis Roost I, Aurigan Coalition)",
+    "3063-03 — Aea III Rogue Battalion (Aea System, Coalition–Taurian border)",
+    "3063-04 — Bromhead Defense (Bromhead VI, FedSuns)",
+    "3063-05 — Vey Expedition (Vey IV, deep periphery)",
+    "3063-06 — Hel Discovery (System dubbed Hel)",
+    "3063-08 — Capellan Campaign Begins (Capellan Confederation space)",
+    "3063-11 — Detroit Defense (Detroit, independent trade hub)",
+    "3063-12→3064-05 — Alliance Expansion Operations (Aurigan/Canopian border expanse)"
+  ]
+}
